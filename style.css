@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family: "Inter", sans-serif;
+}
+.logostarbucks{
+    width: 100px;
+    height: 90px;
+    margin-top: 25px;
+    margin-left: 100px;
+}
+
+body{
+
+ position:relative;
+ overflow: hidden;
+ 
+}
+.conteudo{
+
+   margin-left: 100px;
+}
+h1{
+    margin-top: 200px;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    
+    
+}
+ h1 span{
+    display:inline-block;
+    margin-top: 10px;
+    
+    
+}
+.verde{
+    color:#429867 ;
+}
+p{
+    font-size: 20px;
+    max-width: 700px;
+    margin-top: 20px;
+
+}
+
+button{
+   background-color: #429867;
+   border: none;
+   font-weight: bold;
+   font-size: 16px;
+   border-radius: 30px;
+   padding: 15px;
+   color: #fafafa ;
+   margin-top: 5px;
+   cursor: pointer;
+
+}
+.copoverdegrande{
+     position: absolute;
+     right: 40px;   /*120*/
+     bottom: 0;    /*200*/
+     width: 300px;   /*320*/
+     z-index: 2;
+     transition: 0.5s;
+    
+}
+
+.copospequenos{
+    display: flex; /*habilita super poderes*/
+    justify-content: center; /*alinhamento horizontal*/
+    gap: 30px;
+    margin-top: 5px;
+    align-items: flex-end;
+
+}
+
+.coposverdepequeno{
+   width: 75px;
+   margin-top: 5px;
+   cursor: pointer;
+}
+.coporosapequeno{
+    width: 65px;
+     cursor: pointer;
+}
+
+.copoamarelopequeno{
+    width: 65px;
+     cursor: pointer;
+}
+
+.circle{
+  width: 100%;
+  height: 100%;
+  background: #017143;
+  position: absolute;
+  top: 0;
+  left: 0;
+  clip-path:circle(555px at right 650px) ;
+  z-index: -1;
+  top: 70px;
+
+ 
+}
