@@ -12,3 +12,4 @@ function trocarCopo(imagem, cor){
 
     circulo.style.background = cor
 }
+
